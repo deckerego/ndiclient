@@ -1,6 +1,12 @@
 # Entries are added when a GitHub release is published: the APT repository
 # workflow makes one from the release notes (see packaging/stamp_release.sh)
 # and commits it to main.
+ndiclient (1.0.1-1) unstable; urgency=medium
+
+  * Updated NDI SDK to v6.4
+
+ -- John Ellis <john@deckerego.net>  Mon, 28 Dec 2026 14:20:19 +0000
+
 ndiclient (0.6.0-1) unstable; urgency=medium
 
   * What's Changed
