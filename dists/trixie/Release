@@ -1,19 +1,19 @@
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Tue, 17 Nov 2026 01:46:27 +0000
+Date: Mon, 28 Dec 2026 14:22:04 +0000
 Label: ndiclient
 Origin: ndiclient
 Suite: trixie
 MD5Sum:
- 9ac6c7d6f01d10c38e40919326906de3             9204 main/binary-arm64/Packages
- 6c734e110d1b18e08b427197f30d0ce2             2100 main/binary-arm64/Packages.gz
+ 6379a9ef9540e497451eb1dc6a99c10f            10359 main/binary-arm64/Packages
+ f061ffc9f5d9801743e1b80cfd59bc40             2294 main/binary-arm64/Packages.gz
 SHA1:
- e64d68d62055c371a935aee41007e2c1af52616b             9204 main/binary-arm64/Packages
- 30db331aec79043b00ae51b122b8470bbf4e5e6f             2100 main/binary-arm64/Packages.gz
+ de21a6230d2a49a46bafb2e156c5b6a68b4ddb55            10359 main/binary-arm64/Packages
+ 8f0799b501ebab13f4710dbc13b86aad7db1cd15             2294 main/binary-arm64/Packages.gz
 SHA256:
- b6d5cfdb963326068afdc47ef9d2536562e40687348c4a7d02d87ba9e4cac678             9204 main/binary-arm64/Packages
- 4937938966ec4f19ae596a452e3e9a1a7e3f6f60de16399a7c8a928a0b102fa2             2100 main/binary-arm64/Packages.gz
+ 7f8ff73c01264fddd361b90f3225bfe772c5574cd54a93597c016b135beb2062            10359 main/binary-arm64/Packages
+ 147376e5c5c33e7c56e0123bb202ea1baf681f895411a108d1bbafae1759439b             2294 main/binary-arm64/Packages.gz
 SHA512:
- d6ee395def3eb7793720ca002e1bb33d31fbd54cb9d3660cf32a6fec68d439bf763ddc6ad819749dd77334d9e7e70d97481cbca6c82fc6ed13cd187bee6ec364             9204 main/binary-arm64/Packages
- 99798818705de2c8db881ca74fc9269bfeea1009e891705b716c0fdc17e1c93d6a40971c5583bf8776977d8d0adae637d36ffdeaeb61bd7a798e8c6633830136             2100 main/binary-arm64/Packages.gz
+ 80c0406451bfc16321e672fcac9e2b96235513805fafae403c5b81120f086b58c4cd1c732f4708166e17bf908537de897c764fa540295b9be36baaccd57ef1c5            10359 main/binary-arm64/Packages
+ fa01fc12b49d1878d5fe8736364618d2ee45f01e9241a01ba205e89e5f2ad938b9423792d0fdbbebf3c125f2f5855e0e6b0f70666276d1da8f828160f5ff2bd6             2294 main/binary-arm64/Packages.gz

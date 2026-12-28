@@ -206,3 +206,29 @@ Description: command line NDI video receiver
  .
  NDI is a registered trademark of Vizrt NDI AB. See https://ndi.video/
 
+Package: ndiclient
+Architecture: arm64
+Version: 1.0.1-1+deb13
+Priority: optional
+Section: video
+Maintainer: John Ellis <john@deckerego.net>
+Installed-Size: 5640
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.12)
+Recommends: avahi-daemon
+Filename: pool/trixie/main/n/ndiclient/ndiclient_1.0.1-1+deb13_arm64.deb
+Size: 1544172
+MD5sum: b6de92f01e9e0a1b9fe2edfd6e9f04f6
+SHA1: 358af6e9d48a85dbdaaf4257ecf1f73e67dd3b9c
+SHA256: 1c746ac0c566746214b325f55a7763ecb9ef031f5ddd5fa717cfd0571d270f04
+SHA512: 3ada70ebe019059bc54a2d559c293e0fbf31dacfdb85e8b4fc4b8535159b5f836f1e00921ce7089e330a2b85c8161ac2a1346eaf9eb3c9476ec4772498e51584
+Homepage: https://github.com/deckerego/ndiclient
+Description: command line NDI video receiver
+ ndiclient finds an NDI source on the network by device and stream name
+ and shows its video in a desktop window or fullscreen. Run without
+ arguments, it lists the NDI sources it discovers.
+ .
+ This package bundles the NDI runtime library (libndi) privately in
+ /usr/lib/ndiclient.
+ .
+ NDI is a registered trademark of Vizrt NDI AB. See https://ndi.video/
+

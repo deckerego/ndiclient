@@ -4,26 +4,26 @@ Hash: SHA512
 Architectures: arm64
 Codename: bookworm
 Components: main
-Date: Tue, 17 Nov 2026 01:46:27 +0000
+Date: Mon, 28 Dec 2026 14:22:04 +0000
 Label: ndiclient
 Origin: ndiclient
 Suite: bookworm
 MD5Sum:
- 27ad67ab5fc3b26dca1999f4f3bfce4b             5785 main/binary-arm64/Packages
- 9270b008298b4a706718ec66478a24ae             1534 main/binary-arm64/Packages.gz
+ 788528b5a2bc9087328ab534949e678b             6942 main/binary-arm64/Packages
+ f42042cf680898f9c96d4f596902d44b             1728 main/binary-arm64/Packages.gz
 SHA1:
- d05fd0199d87bc13f6da906af3305e3542d5d0b1             5785 main/binary-arm64/Packages
- e12b3db01b96085332ddc9e69b3379c5d8f98634             1534 main/binary-arm64/Packages.gz
+ 50c90f617989710ae8858c47bb3550fe168a1f94             6942 main/binary-arm64/Packages
+ b5c926823a922bf0f47a347e195313aef33b35ab             1728 main/binary-arm64/Packages.gz
 SHA256:
- 5c682fa23b15d69fbb532cfcb70bdcf4fdac8dc0cb26a26267f0fc33e3e9032e             5785 main/binary-arm64/Packages
- da5917c3698ecf8774183a9c54331eb0af006e53d827ac250c2579c8c9c87193             1534 main/binary-arm64/Packages.gz
+ 09f27904e186923f8308aa603727900b72cf584bfebe836896ad1537d30c6e43             6942 main/binary-arm64/Packages
+ 3ba8afbe9e6cc1e9d595696cc5ab39735e26f049d527dd8a09a8f293b243c307             1728 main/binary-arm64/Packages.gz
 SHA512:
- 93467386314fdc278e5760e94447153410655d32c93c83156265e86ec002b7f3d5f2e6b015c16e4f53bb56232f273afa976b4790949318ebeaccd7e9a6f1a365             5785 main/binary-arm64/Packages
- b03dd8d7113f9ac66f8fc930166fb15d5894e091164eff4f2b611cdf9b41de5bb4d1e95bba73e3a2a28cdc0fb1429bf8efc2b98511c94a25210167f14bfab54a             1534 main/binary-arm64/Packages.gz
+ 39f2eff1cb1e03f56b606129cdea9640c7086114dc5f2374dfd1f73ecb45f4b879f916fbff9c1328313a345877bbf731a7e27bca77d90010bf3b7042439d1814             6942 main/binary-arm64/Packages
+ b845d1349c2fd6c3cd249dc1acbad1b39ba1a815301fc3cb4e0bba7ba4ceab953bfc68152fc57c9456a1dbc434b74dbf90a60230282e62d611e92c26842e0f6b             1728 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQR33VNroXxOtIvc6IGJU3i8P9IjagUCavux8wAKCRCJU3i8P9Ij
-au8aAP0a9uS/hORP3MxRGvIkwDzuphh7H59dNkVUQHEhcZITkgD/aU2j/VNYeDC7
-uO9G5O8xa3k60QmxXVhEnhmcnEbxBAk=
-=qp8S
+iHUEARYKAB0WIQR33VNroXxOtIvc6IGJU3i8P9IjagUCazJwjAAKCRCJU3i8P9Ij
+ak4nAQDOgy28NZKdvuyirZQsSCFIOovdEZFFdFfyhFnGtVFQHwD/XxWW6goIK/bV
+OOZyv4iK0WK39GL9un3nRinnOVz8WA0=
+=fwZ4
 -----END PGP SIGNATURE-----
