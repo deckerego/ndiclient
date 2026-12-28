@@ -67,7 +67,7 @@ jobs:
       NDI_SDK_URL: https://downloads.ndi.tv/SDK/NDI_SDK_Linux/Install_NDI_SDK_v6_Linux.tar.gz
       # SDK v6.3.2. NDI replaces the download in place, so a new SDK release
       # fails the check: review it, update the checksum and the bindings.
-      NDI_SDK_SHA256: f0314f245446defc488b63ceb4689acf1a965aeefdadacb70571bb216a8cc183
+      NDI_SDK_SHA256: 1b066cca076d3e8b49a5f1dc7fbf77065967256807e3cb5ea387c574176eace6
       NDI_SDK_DIR: /opt/ndi/NDI SDK for Linux
       ARTIFACT_PREFIX: &artifact_prefix debian-package-
     steps:
