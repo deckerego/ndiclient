@@ -6,19 +6,15 @@ name: APT repository
 # Pages serves. The tag is the version: it is stamped into Cargo.toml,
 # Cargo.lock and the Debian changelog (with the release notes as its entry)
 # before building, and committed to main once the repository is published.
-# Draft releases don't run it until they are published.
 on:
   release:
     types: [published]
   workflow_dispatch: 
 
-# Publishing commits to gh-pages; two runs at once would race on the push.
 concurrency:
   group: apt-repository
   cancel-in-progress: false
 
-# Actions are pinned to commit SHAs and the images to digests, so a moved tag
-# can't change what runs. The comments name the version each pin was taken from.
 jobs:
   # Looks the release up by its tag rather than reading the event, so a manual
   # run on a release tag gets the same notes and date as the original run.
@@ -57,17 +53,15 @@ jobs:
       matrix:
         include:
           - distribution: trixie
-            image: &trixie debian:trixie@sha256:913f6706df59a68922d1dd08f78c2476560a8d367897200a6005b00e5f67c2d5
+            image: &trixie debian:trixie
           - distribution: bookworm
-            image: debian:bookworm@sha256:2c037a04925515fdd6ea85ea14a682d0e79931f5e9f5d07b6dbfc6ba12f9e858
+            image: debian:bookworm
     container: ${{ matrix.image }}
     permissions:
       contents: read
     env:
       NDI_SDK_URL: https://downloads.ndi.tv/SDK/NDI_SDK_Linux/Install_NDI_SDK_v6_Linux.tar.gz
-      # SDK v6.3.2. NDI replaces the download in place, so a new SDK release
-      # fails the check: review it, update the checksum and the bindings.
-      NDI_SDK_SHA256: 1b066cca076d3e8b49a5f1dc7fbf77065967256807e3cb5ea387c574176eace6
+      NDI_SDK_SHA256: ${{ vars.NDI_SDK_SHA256 }}
       NDI_SDK_DIR: /opt/ndi/NDI SDK for Linux
       ARTIFACT_PREFIX: &artifact_prefix debian-package-
     steps:
@@ -79,9 +73,9 @@ jobs:
             build-essential ca-certificates curl git libsdl2-dev \
             libavahi-client3 dpkg-dev
 
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@v7
 
-      - uses: dtolnay/rust-toolchain@686976e191b89faba57d3206551f0f330d8cb249 # stable
+      - uses: dtolnay/rust-toolchain@stable
         with:
           toolchain: stable
 
@@ -110,7 +104,7 @@ jobs:
       - name: Build the package
         run: packaging/build_deb.sh
 
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+      - uses: actions/upload-artifact@v7
         with:
           name: ${{ env.ARTIFACT_PREFIX }}${{ matrix.distribution }}
           path: target/debian/*.deb
@@ -138,10 +132,10 @@ jobs:
           apt-get install -y --no-install-recommends \
             ca-certificates git apt-utils gnupg gpgv
 
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@v7
 
       # Each artifact lands in its own directory, named after the artifact.
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+      - uses: actions/download-artifact@v8
         with:
           pattern: ${{ env.ARTIFACT_PREFIX }}*
           path: ${{ env.PACKAGE_DIR }}
@@ -198,7 +192,6 @@ jobs:
               "$APT_REPO_DIR/dists/$distribution/InRelease"
           done
 
-      # .nojekyll makes Pages serve the files as they are.
       - name: Publish the APT repository
         run: |
           cd "$APT_REPO_DIR"
@@ -225,11 +218,11 @@ jobs:
           apt-get install -y --no-install-recommends \
             ca-certificates curl git dpkg-dev
 
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@v7
         with:
           ref: ${{ env.MAIN_BRANCH }}
 
-      - uses: dtolnay/rust-toolchain@686976e191b89faba57d3206551f0f330d8cb249 # stable
+      - uses: dtolnay/rust-toolchain@stable
         with:
           toolchain: stable
 
